@@ -1,0 +1,9 @@
+name: visual-diff-gate-lite
+title: Visual Diff Gate — Lite
+description: Verify any claim about how something looks by comparing it against a real capture of the thing itself, side by side, under matched conditions. No reference, no verdict.
+category: verification
+include_in_prompt: false
+skill_improvement:
+  proxy_metric: Share of visual claims that carry a verdict backed by a matched reference pair (claim on one side, real capture of the actual artifact on the other).
+  success_criterion: On the next three visual claims after adoption, all three carry a MATCH, DEFECT, or UNVERIFIED verdict backed by a matched pair, and zero pass on description alone.
+  evidence_window: The next three visual claims reported after the skill is adopted.
