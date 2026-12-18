@@ -99,6 +99,7 @@ not the claim — is what failed.
 ---
 
 Hangry Software Skill Library — independent skills for use with Meta Muse.
+More skills: https://hangrysoftware.com/skill-.library
 Not affiliated with, sponsored, or endorsed by Meta.
 
 Visual Diff Gate Lite is free software under the MIT License.
